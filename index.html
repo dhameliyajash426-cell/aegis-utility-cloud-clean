@@ -315,16 +315,16 @@
 </style>
 <style>
     :root {
-      --bg: #f3f7ff;
-      --card: #ffffff;
-      --line: #d8e5ff;
-      --primary: #0a5cff;
-      --primary-dark: #003fc2;
-      --text: #10223f;
-      --muted: #5c6d8b;
+      --bg: #070d1a;
+      --card: #0f172a;
+      --line: #1e2d4a;
+      --primary: #3b82f6;
+      --primary-dark: #2563eb;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
       --radius-lg: 20px;
       --radius-md: 14px;
-      --shadow: 0 14px 34px rgba(10, 92, 255, 0.13);
+      --shadow: 0 16px 40px rgba(2, 6, 23, 0.55);
       --max: 1180px;
     }
 
@@ -336,7 +336,7 @@
 
     html, body {
       font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: linear-gradient(180deg, #f9fbff 0%, var(--bg) 100%);
+      background: linear-gradient(180deg, #050a14 0%, var(--bg) 100%);
       color: var(--text);
       overflow-x: hidden;
     }
@@ -360,7 +360,7 @@
       top: 0;
       z-index: 40;
       border-bottom: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.88);
+      background: rgba(10, 17, 32, 0.88);
       backdrop-filter: blur(8px);
     }
 
@@ -378,7 +378,7 @@
       gap: 0.62rem;
       text-decoration: none;
       font-weight: 800;
-      color: var(--primary);
+      color: #60a5fa;
     }
 
     .brand-mark {
@@ -388,8 +388,8 @@
       display: grid;
       place-items: center;
       color: #fff;
-      background: linear-gradient(140deg, #0a5cff, #68a8ff);
-      box-shadow: 0 8px 22px rgba(10, 92, 255, 0.34);
+      background: linear-gradient(140deg, #2563eb, #38bdf8);
+      box-shadow: 0 8px 22px rgba(37, 99, 235, 0.4);
     }
 
     .nav-links {
@@ -397,7 +397,7 @@
       align-items: center;
       gap: 0.9rem;
       flex-wrap: wrap;
-      color: #1f3f73;
+      color: #cbd5e1;
       font-weight: 500;
       font-size: 0.93rem;
     }
@@ -428,9 +428,13 @@
     }
 
     .btn.secondary {
-      background: #eef4ff;
-      color: #0c46b9;
-      border: 1px solid #c8daff;
+      background: #172542;
+      color: #93c5fd;
+      border: 1px solid #29416e;
+    }
+
+    .btn.secondary:hover {
+      background: #1e3156;
     }
 
     main {
@@ -439,7 +443,7 @@
 
     .panel {
       background: var(--card);
-      border: 1px solid #e3ecff;
+      border: 1px solid var(--line);
       border-radius: var(--radius-lg);
       box-shadow: var(--shadow);
       padding: 1.35rem;
@@ -472,9 +476,9 @@
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      border: 1px solid #c8daff;
-      background: #f1f7ff;
-      color: #1445af;
+      border: 1px solid #264273;
+      background: #13223f;
+      color: #93c5fd;
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 600;
@@ -512,7 +516,7 @@
     .bullet {
       display: flex;
       gap: 0.5rem;
-      color: #274474;
+      color: #cbd5e1;
       font-size: 0.92rem;
       line-height: 1.5;
     }
@@ -525,20 +529,20 @@
     }
 
     .stat {
-      border: 1px solid #dce8ff;
-      background: #f6faff;
+      border: 1px solid #1e3154;
+      background: #131f38;
       border-radius: 12px;
       padding: 0.74rem;
     }
 
     .stat strong {
-      color: #0a47c0;
+      color: #60a5fa;
       font-size: 1.1rem;
       display: block;
     }
 
     .stat span {
-      color: #4a608e;
+      color: #94a3b8;
       font-size: 0.81rem;
       line-height: 1.4;
     }
@@ -550,11 +554,11 @@
     }
 
     .card {
-      border: 1px solid #dfeaff;
-      background: #fff;
+      border: 1px solid var(--line);
+      background: #131f38;
       border-radius: var(--radius-md);
       padding: 1rem;
-      box-shadow: 0 8px 20px rgba(14, 63, 168, 0.06);
+      box-shadow: 0 8px 20px rgba(2, 6, 23, 0.35);
     }
 
     .card h3 {
@@ -563,15 +567,15 @@
     }
 
     .card p {
-      color: #5a6b8a;
+      color: #94a3b8;
       font-size: 0.91rem;
       line-height: 1.57;
     }
 
     .ad-slot {
       width: 100%;
-      border: 1px dashed #8db0fa;
-      background: #f7faff;
+      border: 1px dashed #33528a;
+      background: #0b1324;
       border-radius: 12px;
       padding: 0.8rem;
       text-align: center;
@@ -592,13 +596,13 @@
       font-size: 0.76rem;
       text-transform: uppercase;
       letter-spacing: 0.35px;
-      color: #2b4a82;
+      color: #93c5fd;
       font-weight: 700;
       margin-bottom: 0.32rem;
     }
 
     .ad-note {
-      color: #4f6696;
+      color: #94a3b8;
       font-size: 0.86rem;
       line-height: 1.48;
       max-width: 560px;
@@ -608,9 +612,9 @@
       display: inline-flex;
       align-items: center;
       gap: 0.38rem;
-      background: #eef5ff;
-      border: 1px solid #cfe0ff;
-      color: #1f4ea8;
+      background: #13223f;
+      border: 1px solid #264273;
+      color: #93c5fd;
       border-radius: 999px;
       padding: 0.34rem 0.62rem;
       font-size: 0.8rem;
@@ -624,14 +628,14 @@
     }
 
     .format {
-      border: 1px solid #deebff;
+      border: 1px solid var(--line);
       border-radius: 14px;
-      background: #fff;
+      background: #131f38;
       padding: 0.9rem;
     }
 
     .format h4 {
-      color: #18409a;
+      color: #93c5fd;
       margin-bottom: 0.45rem;
       font-size: 0.95rem;
     }
@@ -655,25 +659,25 @@
     }
 
     .step {
-      border: 1px solid #dae8ff;
-      background: #f8fbff;
+      border: 1px solid var(--line);
+      background: #131f38;
       border-radius: 12px;
       padding: 0.76rem;
-      color: #34507e;
+      color: #cbd5e1;
       font-size: 0.92rem;
       line-height: 1.55;
     }
 
     .step strong {
-      color: #1741a0;
+      color: #60a5fa;
     }
 
     .mono {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
       font-size: 0.85rem;
-      color: #1744a5;
-      background: #edf4ff;
-      border: 1px solid #d5e4ff;
+      color: #93c5fd;
+      background: #172542;
+      border: 1px solid #29416e;
       border-radius: 8px;
       padding: 0.06rem 0.36rem;
       display: inline-block;
@@ -688,20 +692,20 @@
     }
 
     .control-card {
-      border: 1px solid #d9e7ff;
-      background: #f9fbff;
+      border: 1px solid var(--line);
+      background: #131f38;
       border-radius: 12px;
       padding: 0.9rem;
     }
 
     .control-card h4 {
-      color: #1a429e;
+      color: #93c5fd;
       margin-bottom: 0.45rem;
       font-size: 0.94rem;
     }
 
     .control-card p {
-      color: #4f638d;
+      color: #94a3b8;
       font-size: 0.86rem;
       line-height: 1.5;
     }
@@ -709,7 +713,7 @@
     footer {
       margin-top: 1.3rem;
       border-top: 1px solid var(--line);
-      background: #f7faff;
+      background: #0a1120;
     }
 
     .footer-inner {
@@ -719,12 +723,12 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 0.75rem;
-      color: #325381;
+      color: #94a3b8;
       font-size: 0.92rem;
     }
 
     .footer-inner a {
-      color: #1548b3;
+      color: #60a5fa;
       font-weight: 600;
       text-decoration: none;
     }
@@ -735,9 +739,9 @@
       left: 0;
       right: 0;
       z-index: 50;
-      background: rgba(255, 255, 255, 0.96);
+      background: rgba(10, 17, 32, 0.94);
       backdrop-filter: blur(8px);
-      border-top: 1px solid #cddcff;
+      border-top: 1px solid var(--line);
       padding: 0.42rem 0.65rem;
     }
 
@@ -756,17 +760,17 @@
       display: none;
       place-items: center;
       z-index: 70;
-      background: rgba(5, 16, 43, 0.68);
+      background: rgba(2, 6, 23, 0.78);
       padding: 1rem;
     }
 
     .overlay-card {
       width: min(100%, 560px);
       min-height: 310px;
-      background: #fff;
-      border: 1px solid #d8e7ff;
+      background: #0f172a;
+      border: 1px solid var(--line);
       border-radius: 16px;
-      box-shadow: 0 18px 44px rgba(9, 31, 80, 0.35);
+      box-shadow: 0 18px 44px rgba(2, 6, 23, 0.65);
       padding: 1rem;
     }
 
@@ -779,11 +783,11 @@
     }
 
     .close {
-      border: 1px solid #cddcff;
-      background: #f2f7ff;
+      border: 1px solid #29416e;
+      background: #172542;
       border-radius: 10px;
       cursor: pointer;
-      color: #385585;
+      color: #cbd5e1;
       padding: 0.3rem 0.58rem;
       font-weight: 600;
     }
